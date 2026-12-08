@@ -1,0 +1,847 @@
+{
+ "fetched_at": "2026-12-08T17:00:47Z",
+ "rows": {
+  "XsoCS1TfEyfFhfvj8EtZ528L3CaKBDBRqRapnBbDF2W": {
+   "symbol": "SPYx",
+   "pledged_usd": 15215774.22093766,
+   "multiplier": 1.007474126658766,
+   "kamino_usd": 6385949.911895866,
+   "jup_usd": 8829824.309041794,
+   "points": [
+    {
+     "usd_in": 1000,
+     "usd_out": 1000.17124,
+     "loss": 0.0
+    },
+    {
+     "usd_in": 10000,
+     "usd_out": 9988.677223,
+     "loss": 0.0013032945238456994
+    },
+    {
+     "usd_in": 25000,
+     "usd_out": 24945.914394,
+     "loss": 0.0023342645205435275
+    },
+    {
+     "usd_in": 50000,
+     "usd_out": 49810.200297,
+     "loss": 0.003966554827151358
+    },
+    {
+     "usd_in": 100000,
+     "usd_out": 99208.326764,
+     "loss": 0.008086587612737173
+    },
+    {
+     "usd_in": 250000,
+     "usd_out": 244018.68793,
+     "loss": 0.024092362703810655
+    },
+    {
+     "usd_in": 500000,
+     "usd_out": 464888.971586,
+     "loss": 0.07038124474365004
+    },
+    {
+     "usd_in": 531250,
+     "no_route": true,
+     "detail": "{\"error\":\"No routes found\",\"errorCode\":\"NO_ROUTES_FOUND\"}",
+     "refine": true
+    }
+   ],
+   "sellable": {
+    "1pct": 117931.76878072543,
+    "5pct": 389923.6498836344,
+    "10pct": 500000
+   }
+  },
+  "Xs8S1uUs1zvS2p7iwtsG3b6fkhpvmwz4GYU3gWAmWHZ": {
+   "symbol": "QQQx",
+   "pledged_usd": 6073473.171527024,
+   "multiplier": 1.0034560758968376,
+   "kamino_usd": 5234426.367967965,
+   "jup_usd": 839046.8035590597,
+   "points": [
+    {
+     "usd_in": 1000,
+     "usd_out": 998.7328,
+     "loss": 0.0
+    },
+    {
+     "usd_in": 10000,
+     "usd_out": 9977.055493,
+     "loss": 0.0010285540837349227
+    },
+    {
+     "usd_in": 25000,
+     "usd_out": 24904.826308,
+     "loss": 0.0025429701317509767
+    },
+    {
+     "usd_in": 50000,
+     "usd_out": 49673.859903,
+     "loss": 0.005262270288910131
+    },
+    {
+     "usd_in": 100000,
+     "usd_out": 98866.338047,
+     "loss": 0.010082195688376316
+    },
+    {
+     "usd_in": 250000,
+     "usd_out": 243084.644893,
+     "loss": 0.026427709621632545
+    },
+    {
+     "usd_in": 375000,
+     "usd_out": 358818.572514,
+     "loss": 0.04193641512124158,
+     "refine": true
+    },
+    {
+     "usd_in": 437500,
+     "usd_out": 414974.180924,
+     "loss": 0.05028410647915904,
+     "refine": true
+    },
+    {
+     "usd_in": 453125,
+     "usd_out": 428880.137924,
+     "loss": 0.05230498338750034,
+     "refine": true
+    },
+    {
+     "usd_in": 468750,
+     "no_route": true,
+     "detail": "{\"error\":\"No routes found\",\"errorCode\":\"NO_ROUTES_FOUND\"}",
+     "refine": true
+    }
+   ],
+   "sellable": {
+    "1pct": 99147.33443399955,
+    "5pct": 435372.86637872655,
+    "10pct": 453125
+   }
+  },
+  "XsP7xzNPvEHS1m6qfanPUGjNmdnmsLKEoNAnHjdxxyZ": {
+   "symbol": "MSTRx",
+   "pledged_usd": 5485582.970988227,
+   "multiplier": 1.0,
+   "kamino_usd": 5485582.970988227,
+   "jup_usd": 0,
+   "points": [
+    {
+     "usd_in": 1000,
+     "usd_out": 997.708856,
+     "loss": 0.0
+    },
+    {
+     "usd_in": 10000,
+     "usd_out": 9933.022895,
+     "loss": 0.004416685763085959
+    },
+    {
+     "usd_in": 25000,
+     "usd_out": 24546.406444,
+     "loss": 0.01588900223213008
+    },
+    {
+     "usd_in": 50000,
+     "usd_out": 47960.186817,
+     "loss": 0.03859354302453932
+    },
+    {
+     "usd_in": 100000,
+     "usd_out": 93161.158327,
+     "loss": 0.06624905886372123
+    },
+    {
+     "usd_in": 250000,
+     "usd_out": 224837.303607,
+     "loss": 0.0985855151835997
+    },
+    {
+     "usd_in": 500000,
+     "usd_out": 14702.418608,
+     "loss": 0.9705276373571651
+    },
+    {
+     "usd_in": 1000000,
+     "usd_out": 397673.709038,
+     "loss": 0.6014130709109391
+    },
+    {
+     "usd_in": 2000000,
+     "usd_out": 397646.331017,
+     "loss": 0.8007202559014871
+    },
+    {
+     "usd_in": 4000000,
+     "usd_out": 14702.418623,
+     "loss": 0.9963159546658871
+    },
+    {
+     "usd_in": 8000000,
+     "usd_out": 14702.418624,
+     "loss": 0.9981579773328182
+    },
+    {
+     "usd_in": 16000000,
+     "no_route": true,
+     "detail": "{\"error\":\"The route plan does not consume all the amount, please lower your amount\",\"errorCode\":\"ROUTE_PLAN_DOES_NOT_CONSUME_ALL_THE_AMOUNT\",\"meta\":{\"partialInAmount\":\"25733644756824\",\"partialOutAmoun"
+    }
+   ],
+   "sellable": {
+    "1pct": 17300.15718967424,
+    "5pct": 70622.39055996957,
+    "10pct": 250405.55582200637
+   }
+  },
+  "Xsc9qvGR1efVDFGLrVsmkzv3qi45LTBjeUKSPmx9qEh": {
+   "symbol": "NVDAx",
+   "pledged_usd": 3639915.673310344,
+   "multiplier": 1.0028200945446666,
+   "kamino_usd": 2670011.5573060066,
+   "jup_usd": 969904.1160043376,
+   "points": [
+    {
+     "usd_in": 1000,
+     "usd_out": 998.562497,
+     "loss": 0.0
+    },
+    {
+     "usd_in": 10000,
+     "usd_out": 9972.696965,
+     "loss": 0.0012946615799050987
+    },
+    {
+     "usd_in": 25000,
+     "usd_out": 24901.114553,
+     "loss": 0.002521539600740641
+    },
+    {
+     "usd_in": 50000,
+     "usd_out": 49697.31037,
+     "loss": 0.004622935083050783
+    },
+    {
+     "usd_in": 100000,
+     "usd_out": 98934.961025,
+     "loss": 0.009226149367394076
+    },
+    {
+     "usd_in": 250000,
+     "usd_out": 243367.797611,
+     "loss": 0.025127427308137773
+    },
+    {
+     "usd_in": 375000,
+     "usd_out": 359711.885201,
+     "loss": 0.039387422668915484,
+     "refine": true
+    },
+    {
+     "usd_in": 406250,
+     "usd_out": 388255.660206,
+     "loss": 0.04291795117649322,
+     "refine": true
+    },
+    {
+     "usd_in": 421875,
+     "usd_out": 402350.98642,
+     "loss": 0.04490619308802335,
+     "refine": true
+    },
+    {
+     "usd_in": 437500,
+     "no_route": true,
+     "detail": "{\"error\":\"No routes found\",\"errorCode\":\"NO_ROUTES_FOUND\"}",
+     "refine": true
+    }
+   ],
+   "sellable": {
+    "1pct": 107299.89094734732,
+    "5pct": 421875,
+    "10pct": 421875
+   }
+  },
+  "XsCPL9dNWBMvFtTmwcCA5v3xWPSMEBCszbQdiLLq6aN": {
+   "symbol": "GOOGLx",
+   "pledged_usd": 3368308.484549279,
+   "multiplier": 1.0029181453141018,
+   "kamino_usd": 3368308.484549279,
+   "jup_usd": 0,
+   "points": [
+    {
+     "usd_in": 1000,
+     "usd_out": 999.817172,
+     "loss": 0.0
+    },
+    {
+     "usd_in": 10000,
+     "usd_out": 9972.888698,
+     "loss": 0.002528764528961225
+    },
+    {
+     "usd_in": 25000,
+     "usd_out": 24874.546275,
+     "loss": 0.0048362051937230754
+    },
+    {
+     "usd_in": 50000,
+     "usd_out": 49558.772371,
+     "loss": 0.008643304818133246
+    },
+    {
+     "usd_in": 100000,
+     "usd_out": 98238.770619,
+     "loss": 0.0174326529870803
+    },
+    {
+     "usd_in": 175000,
+     "usd_out": 169260.494766,
+     "loss": 0.032620308671508114,
+     "refine": true
+    },
+    {
+     "usd_in": 212500,
+     "usd_out": 203486.903962,
+     "loss": 0.042239464147339256,
+     "refine": true
+    },
+    {
+     "usd_in": 231250,
+     "usd_out": 220201.11365,
+     "loss": 0.047604843498327054,
+     "refine": true
+    },
+    {
+     "usd_in": 240625,
+     "usd_out": 228348.073145,
+     "loss": 0.050847463062054565,
+     "refine": true
+    },
+    {
+     "usd_in": 250000,
+     "no_route": true,
+     "detail": "{\"error\":\"No routes found\",\"errorCode\":\"NO_ROUTES_FOUND\"}"
+    }
+   ],
+   "sellable": {
+    "1pct": 57717.83729457883,
+    "5pct": 238174.8309158326,
+    "10pct": 240625
+   }
+  },
+  "XsDoVfqeBukxuZHWhdvWHBhgEHjGNst4MLodqsJHzoB": {
+   "symbol": "TSLAx",
+   "pledged_usd": 3239776.549373124,
+   "multiplier": 1.0,
+   "kamino_usd": 2125003.675828478,
+   "jup_usd": 1114772.8735446457,
+   "points": [
+    {
+     "usd_in": 1000,
+     "usd_out": 1002.151106,
+     "loss": 0.0
+    },
+    {
+     "usd_in": 10000,
+     "usd_out": 10008.466745,
+     "loss": 0.0013016315525576916
+    },
+    {
+     "usd_in": 25000,
+     "usd_out": 24982.956434,
+     "loss": 0.002826767962475385
+    },
+    {
+     "usd_in": 50000,
+     "usd_out": 49858.907624,
+     "loss": 0.004962279131586533
+    },
+    {
+     "usd_in": 100000,
+     "usd_out": 99051.764935,
+     "loss": 0.011608485567045967
+    },
+    {
+     "usd_in": 250000,
+     "usd_out": 241302.352008,
+     "loss": 0.036862403031664326
+    },
+    {
+     "usd_in": 281250,
+     "usd_out": 269357.518648,
+     "loss": 0.044340103876954196,
+     "refine": true
+    },
+    {
+     "usd_in": 296875,
+     "usd_out": 283417.480327,
+     "loss": 0.04737977965444351,
+     "refine": true
+    },
+    {
+     "usd_in": 312500,
+     "no_route": true,
+     "detail": "{\"error\":\"No routes found\",\"errorCode\":\"NO_ROUTES_FOUND\"}",
+     "refine": true
+    }
+   ],
+   "sellable": {
+    "1pct": 87899.22053530996,
+    "5pct": 296875,
+    "10pct": 296875
+   }
+  },
+  "XsueG8BtpquVJX9LVLLEGuViXUungE6WmK5YZ3p3bd1": {
+   "symbol": "CRCLx",
+   "pledged_usd": 2278699.0457250355,
+   "multiplier": 1.0,
+   "kamino_usd": 2278699.0457250355,
+   "jup_usd": 0,
+   "points": [
+    {
+     "usd_in": 1000,
+     "usd_out": 999.063104,
+     "loss": 0.0
+    },
+    {
+     "usd_in": 10000,
+     "usd_out": 9979.297963,
+     "loss": 0.0011343704871717986
+    },
+    {
+     "usd_in": 25000,
+     "usd_out": 24908.596875,
+     "loss": 0.0027217790238803774
+    },
+    {
+     "usd_in": 50000,
+     "usd_out": 49697.044199,
+     "loss": 0.005127023507816353
+    },
+    {
+     "usd_in": 100000,
+     "usd_out": 98924.019963,
+     "loss": 0.009832116040189631
+    },
+    {
+     "usd_in": 250000,
+     "usd_out": 243519.139584,
+     "loss": 0.025009977411797224
+    },
+    {
+     "usd_in": 500000,
+     "usd_out": 473570.668301,
+     "loss": 0.051970458312511125
+    },
+    {
+     "usd_in": 750000,
+     "usd_out": 697184.662047,
+     "loss": 0.06954871451643552,
+     "refine": true
+    },
+    {
+     "usd_in": 875000,
+     "usd_out": 806639.467571,
+     "loss": 0.07726181305960833,
+     "refine": true
+    },
+    {
+     "usd_in": 906250,
+     "usd_out": 833761.041657,
+     "loss": 0.07912505204738374,
+     "refine": true
+    },
+    {
+     "usd_in": 937500,
+     "no_route": true,
+     "detail": "{\"error\":\"No routes found\",\"errorCode\":\"NO_ROUTES_FOUND\"}",
+     "refine": true
+    }
+   ],
+   "sellable": {
+    "1pct": 101659.16616017214,
+    "5pct": 481728.2718382543,
+    "10pct": 906250
+   }
+  },
+  "SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb": {
+   "symbol": "SPCX",
+   "pledged_usd": 874665.30630924,
+   "multiplier": 1.0,
+   "kamino_usd": 874665.30630924,
+   "jup_usd": 0,
+   "points": [
+    {
+     "usd_in": 1000,
+     "usd_out": 996.140071,
+     "loss": 0.0
+    },
+    {
+     "usd_in": 10000,
+     "usd_out": 9972.084587,
+     "loss": -0.0010725275803105117
+    },
+    {
+     "usd_in": 25000,
+     "usd_out": 24869.88146,
+     "loss": 0.0013500235952258466
+    },
+    {
+     "usd_in": 50000,
+     "usd_out": 49680.505198,
+     "loss": 0.0025397703733174293
+    },
+    {
+     "usd_in": 100000,
+     "usd_out": 99106.474424,
+     "loss": 0.005094993071511511
+    },
+    {
+     "usd_in": 250000,
+     "usd_out": 246345.05801,
+     "loss": 0.010801532107024281
+    },
+    {
+     "usd_in": 500000,
+     "usd_out": 488052.716324,
+     "loss": 0.020112270287337974
+    },
+    {
+     "usd_in": 1000000,
+     "usd_out": 930745.113004,
+     "loss": 0.06564835598908447
+    },
+    {
+     "usd_in": 1125000,
+     "usd_out": 1047489.263307,
+     "loss": 0.06529052038907479,
+     "refine": true
+    },
+    {
+     "usd_in": 1187500,
+     "no_route": true,
+     "detail": "{\"error\":\"No routes found\",\"errorCode\":\"NO_ROUTES_FOUND\"}",
+     "refine": true
+    }
+   ],
+   "sellable": {
+    "1pct": 228931.21990309164,
+    "5pct": 828176.3161245512,
+    "10pct": 1125000
+   }
+  },
+  "Xs78JED6PFZxWc2wCEPspZW9kL3Se5J7L5TChKgsidH": {
+   "symbol": "STRCx",
+   "pledged_usd": 325729.28836664656,
+   "multiplier": 1.1115384241375283,
+   "kamino_usd": 325729.28836664656,
+   "jup_usd": 0,
+   "points": [
+    {
+     "usd_in": 1000,
+     "usd_out": 998.719857,
+     "loss": 0.0
+    },
+    {
+     "usd_in": 10000,
+     "usd_out": 9639.074652,
+     "loss": 0.034857013762168765
+    },
+    {
+     "usd_in": 10938,
+     "no_route": true,
+     "detail": "{\"error\":\"No routes found\",\"errorCode\":\"NO_ROUTES_FOUND\"}",
+     "refine": true
+    }
+   ],
+   "sellable": {
+    "1pct": 3581.976775580224,
+    "5pct": 10000,
+    "10pct": 10000
+   }
+  },
+  "XsvNBAYkrDRNhA7wPHQfX3ZUXZyZLdnCQDfHZ56bzpg": {
+   "symbol": "HOODx",
+   "pledged_usd": 235787.9138484,
+   "multiplier": 1.0,
+   "kamino_usd": 235787.9138484,
+   "jup_usd": 0,
+   "points": [
+    {
+     "usd_in": 1000,
+     "usd_out": 995.348587,
+     "loss": 0.0
+    },
+    {
+     "usd_in": 10000,
+     "usd_out": 9900.212197,
+     "loss": 0.005352262885163328
+    },
+    {
+     "usd_in": 25000,
+     "usd_out": 24622.969071,
+     "loss": 0.010478564290160475
+    },
+    {
+     "usd_in": 50000,
+     "usd_out": 48835.35902,
+     "loss": 0.018728520684582972
+    },
+    {
+     "usd_in": 75000,
+     "usd_out": 72623.667401,
+     "loss": 0.02715935101170075,
+     "refine": true
+    },
+    {
+     "usd_in": 81250,
+     "usd_out": 78373.988794,
+     "loss": 0.030889327014157808,
+     "refine": true
+    },
+    {
+     "usd_in": 84375,
+     "no_route": true,
+     "detail": "{\"error\":\"No routes found\",\"errorCode\":\"NO_ROUTES_FOUND\"}",
+     "refine": true
+    }
+   ],
+   "sellable": {
+    "1pct": 23599.679615909918,
+    "5pct": 81250,
+    "10pct": 81250
+   }
+  },
+  "XsbEhLAtcf6HdfpFZ5xEMdqW8nfAvcsP5bdudRLJzJp": {
+   "symbol": "AAPLx",
+   "pledged_usd": 202543.016346572,
+   "multiplier": 1.0038023030588032,
+   "kamino_usd": 202543.016346572,
+   "jup_usd": 0,
+   "points": [
+    {
+     "usd_in": 1000,
+     "usd_out": 998.459911,
+     "loss": 0.0
+    },
+    {
+     "usd_in": 10000,
+     "usd_out": 9954.437788,
+     "loss": 0.003020784476944538
+    },
+    {
+     "usd_in": 25000,
+     "usd_out": 24818.506424,
+     "loss": 0.00572847640349583
+    },
+    {
+     "usd_in": 50000,
+     "usd_out": 49367.165803,
+     "loss": 0.01113374189341898
+    },
+    {
+     "usd_in": 100000,
+     "usd_out": 97476.961757,
+     "loss": 0.02372683486738414
+    },
+    {
+     "usd_in": 175000,
+     "usd_out": 166971.100351,
+     "loss": 0.044407729421311104,
+     "refine": true
+    },
+    {
+     "usd_in": 212500,
+     "usd_out": 199864.561752,
+     "loss": 0.05801013764782115,
+     "refine": true
+    },
+    {
+     "usd_in": 231250,
+     "usd_out": 215437.957498,
+     "loss": 0.06693940364787332,
+     "refine": true
+    },
+    {
+     "usd_in": 240625,
+     "usd_out": 223154.507575,
+     "loss": 0.07117416939953236,
+     "refine": true
+    },
+    {
+     "usd_in": 250000,
+     "no_route": true,
+     "detail": "{\"error\":\"No routes found\",\"errorCode\":\"NO_ROUTES_FOUND\"}"
+    }
+   ],
+   "sellable": {
+    "1pct": 44756.30801330399,
+    "5pct": 190417.13373166707,
+    "10pct": 240625
+   }
+  },
+  "SKHYhSjuRWHgikq8eRKbtBbpABgJSkd7ytQV14i9EQ3": {
+   "symbol": "SKHY",
+   "pledged_usd": 23088.09131717084,
+   "multiplier": 1.0093674967941528,
+   "kamino_usd": 23088.09131717084,
+   "jup_usd": 0,
+   "points": [
+    {
+     "usd_in": 1000,
+     "usd_out": 992.590783,
+     "loss": 0.0
+    },
+    {
+     "usd_in": 10000,
+     "usd_out": 9901.92568,
+     "loss": 0.002416116531680501
+    },
+    {
+     "usd_in": 25000,
+     "usd_out": 24583.721296,
+     "loss": 0.009310917770228855
+    },
+    {
+     "usd_in": 50000,
+     "usd_out": 48588.619313,
+     "loss": 0.020973796146966595
+    },
+    {
+     "usd_in": 100000,
+     "usd_out": 94902.840114,
+     "loss": 0.04388755427320945
+    },
+    {
+     "usd_in": 250000,
+     "usd_out": 222708.347043,
+     "loss": 0.10251696526986598
+    },
+    {
+     "usd_in": 500000,
+     "no_route": true,
+     "detail": "{\"error\":\"No routes found\",\"errorCode\":\"NO_ROUTES_FOUND\"}"
+    }
+   ],
+   "sellable": {
+    "1pct": 26477.084402992572,
+    "5pct": 115638.34334052698,
+    "10pct": 243560.488088454
+   }
+  },
+  "MUxEsUKSMACyw5fZf68wxf5FLnZVhtU9CwH8uNNGay1": {
+   "symbol": "MU",
+   "pledged_usd": 21403.114662864442,
+   "multiplier": 1.0001831876134923,
+   "kamino_usd": 21403.114662864442,
+   "jup_usd": 0,
+   "points": [
+    {
+     "usd_in": 1000,
+     "usd_out": 994.884205,
+     "loss": 0.0
+    },
+    {
+     "usd_in": 10000,
+     "usd_out": 9940.669608,
+     "loss": 0.0008214465521643177
+    },
+    {
+     "usd_in": 25000,
+     "usd_out": 24793.919734,
+     "loss": 0.0031434971268842204
+    },
+    {
+     "usd_in": 50000,
+     "usd_out": 49393.867105,
+     "loss": 0.007042892896264252
+    },
+    {
+     "usd_in": 100000,
+     "usd_out": 97978.599343,
+     "loss": 0.015175848097819578
+    },
+    {
+     "usd_in": 250000,
+     "usd_out": 238700.024205,
+     "loss": 0.04029022471012089
+    },
+    {
+     "usd_in": 500000,
+     "usd_out": 458116.769674,
+     "loss": 0.07905509531332844
+    },
+    {
+     "usd_in": 625000,
+     "usd_out": 561545.931509,
+     "loss": 0.09690646821114213,
+     "refine": true
+    },
+    {
+     "usd_in": 687500,
+     "usd_out": 611279.923144,
+     "loss": 0.10629354733398344,
+     "refine": true
+    },
+    {
+     "usd_in": 718750,
+     "usd_out": 635368.194454,
+     "loss": 0.11146390004828666,
+     "refine": true
+    },
+    {
+     "usd_in": 750000,
+     "no_route": true,
+     "detail": "{\"error\":\"No routes found\",\"errorCode\":\"NO_ROUTES_FOUND\"}",
+     "refine": true
+    }
+   ],
+   "sellable": {
+    "1pct": 68179.7823205164,
+    "5pct": 312619.68077532866,
+    "10pct": 645597.0072557665
+   }
+  },
+  "SNDKbwMUQvZhnLnxLduradgLHG5KrPuKwpnrkkGRhfH": {
+   "symbol": "SNDK",
+   "pledged_usd": 17054.11011690717,
+   "multiplier": 8.000000606916512,
+   "kamino_usd": 17054.11011690717,
+   "jup_usd": 0,
+   "points": [
+    {
+     "usd_in": 1000,
+     "usd_out": 991.037636,
+     "loss": 0.0
+    },
+    {
+     "usd_in": 10000,
+     "usd_out": 9594.045822,
+     "loss": 0.03191912461334623
+    },
+    {
+     "usd_in": 10938,
+     "usd_out": 10413.554369,
+     "loss": 0.039293398286814885,
+     "refine": true
+    },
+    {
+     "usd_in": 11875,
+     "no_route": true,
+     "detail": "{\"error\":\"No routes found\",\"errorCode\":\"NO_ROUTES_FOUND\"}",
+     "refine": true
+    }
+   ],
+   "sellable": {
+    "1pct": 3819.6261987200182,
+    "5pct": 10938,
+    "10pct": 10938
+   }
+  }
+ }
+}
