@@ -1,0 +1,835 @@
+{
+ "fetched_at": "2026-12-16T07:19:51Z",
+ "rows": {
+  "XsoCS1TfEyfFhfvj8EtZ528L3CaKBDBRqRapnBbDF2W": {
+   "symbol": "SPYx",
+   "pledged_usd": 14962549.280733835,
+   "multiplier": 1.007474126658766,
+   "kamino_usd": 6540062.802213868,
+   "jup_usd": 8422486.478519967,
+   "points": [
+    {
+     "usd_in": 1000,
+     "usd_out": 1000.400679,
+     "loss": 0.0
+    },
+    {
+     "usd_in": 10000,
+     "usd_out": 10002.047674,
+     "loss": 0.00019583313377591338
+    },
+    {
+     "usd_in": 25000,
+     "usd_out": 24997.581101,
+     "loss": 0.0004972357280856876
+    },
+    {
+     "usd_in": 50000,
+     "usd_out": 49971.848657,
+     "loss": 0.0009633198779546159
+    },
+    {
+     "usd_in": 100000,
+     "usd_out": 99671.520543,
+     "loss": 0.0036839974695778155
+    },
+    {
+     "usd_in": 250000,
+     "usd_out": 244483.997386,
+     "loss": 0.022455691931812405
+    },
+    {
+     "usd_in": 500000,
+     "usd_out": 473757.309322,
+     "loss": 0.05286487850934374
+    },
+    {
+     "usd_in": 750000,
+     "usd_out": 684740.819913,
+     "loss": 0.08737790862295092,
+     "refine": true
+    },
+    {
+     "usd_in": 781250,
+     "no_route": true,
+     "detail": "{\"error\":\"The route plan does not consume all the amount, please lower your amount\",\"errorCode\":\"ROUTE_PLAN_DOES_NOT_CONSUME_ALL_THE_AMOUNT\",\"meta\":{\"partialInAmount\":\"101956725814\",\"partialOutAmount\"",
+     "refine": true
+    }
+   ],
+   "sellable": {
+    "1pct": 150469.62497015565,
+    "5pct": 476447.2612409458,
+    "10pct": 750000
+   }
+  },
+  "Xs8S1uUs1zvS2p7iwtsG3b6fkhpvmwz4GYU3gWAmWHZ": {
+   "symbol": "QQQx",
+   "pledged_usd": 5288336.255467771,
+   "multiplier": 1.0034560758968376,
+   "kamino_usd": 4452314.5645344015,
+   "jup_usd": 836021.6909333692,
+   "points": [
+    {
+     "usd_in": 1000,
+     "usd_out": 997.512778,
+     "loss": 0.0
+    },
+    {
+     "usd_in": 10000,
+     "usd_out": 9967.244881,
+     "loss": 0.0007902554407177576
+    },
+    {
+     "usd_in": 25000,
+     "usd_out": 24875.764935,
+     "loss": 0.0024883697279315387
+    },
+    {
+     "usd_in": 50000,
+     "usd_out": 49648.724838,
+     "loss": 0.0045495970979932965
+    },
+    {
+     "usd_in": 100000,
+     "usd_out": 98710.752744,
+     "loss": 0.010431195258332915
+    },
+    {
+     "usd_in": 250000,
+     "usd_out": 241933.455663,
+     "loss": 0.029853206900974705
+    },
+    {
+     "usd_in": 500000,
+     "usd_out": 466578.748179,
+     "loss": 0.06451574662635562
+    },
+    {
+     "usd_in": 531250,
+     "no_route": true,
+     "detail": "{\"error\":\"The route plan does not consume all the amount, please lower your amount\",\"errorCode\":\"ROUTE_PLAN_DOES_NOT_CONSUME_ALL_THE_AMOUNT\",\"meta\":{\"partialInAmount\":\"75234125849\",\"partialOutAmount\":",
+     "refine": true
+    }
+   ],
+   "sellable": {
+    "1pct": 96334.36995712729,
+    "5pct": 395306.671543987,
+    "10pct": 500000
+   }
+  },
+  "XsP7xzNPvEHS1m6qfanPUGjNmdnmsLKEoNAnHjdxxyZ": {
+   "symbol": "MSTRx",
+   "pledged_usd": 5028323.857630539,
+   "multiplier": 1.0,
+   "kamino_usd": 5028323.857630539,
+   "jup_usd": 0,
+   "points": [
+    {
+     "usd_in": 1000,
+     "usd_out": 994.985655,
+     "loss": 0.0
+    },
+    {
+     "usd_in": 10000,
+     "usd_out": 9875.851158,
+     "loss": 0.007437835071099519
+    },
+    {
+     "usd_in": 25000,
+     "usd_out": 24143.017495,
+     "loss": 0.02941243931803217
+    },
+    {
+     "usd_in": 50000,
+     "usd_out": 47477.68452,
+     "loss": 0.045660924227093336
+    },
+    {
+     "usd_in": 100000,
+     "usd_out": 93646.387432,
+     "loss": 0.05881670794540239
+    },
+    {
+     "usd_in": 250000,
+     "usd_out": 228869.007275,
+     "loss": 0.07991032383275909
+    },
+    {
+     "usd_in": 500000,
+     "usd_out": 370920.687897,
+     "loss": 0.25442002900634775
+    },
+    {
+     "usd_in": 1000000,
+     "usd_out": 366731.127243,
+     "loss": 0.6314206889314399
+    },
+    {
+     "usd_in": 2000000,
+     "usd_out": 358284.780218,
+     "loss": 0.8199548011483643
+    },
+    {
+     "usd_in": 4000000,
+     "no_route": true,
+     "detail": "{\"error\":\"The route plan does not consume all the amount, please lower your amount\",\"errorCode\":\"ROUTE_PLAN_DOES_NOT_CONSUME_ALL_THE_AMOUNT\",\"meta\":{\"partialInAmount\":\"6461623362040\",\"partialOutAmount"
+    }
+   ],
+   "sellable": {
+    "1pct": 11748.949537458535,
+    "5pct": 66491.13373180469,
+    "10pct": 278780.1703453359
+   }
+  },
+  "Xsc9qvGR1efVDFGLrVsmkzv3qi45LTBjeUKSPmx9qEh": {
+   "symbol": "NVDAx",
+   "pledged_usd": 4789378.918210766,
+   "multiplier": 1.0028200945446666,
+   "kamino_usd": 3882402.653491116,
+   "jup_usd": 906976.2647196499,
+   "points": [
+    {
+     "usd_in": 1000,
+     "usd_out": 1000.833481,
+     "loss": 0.0
+    },
+    {
+     "usd_in": 10000,
+     "usd_out": 10004.293281,
+     "loss": 0.00040381632676400603
+    },
+    {
+     "usd_in": 25000,
+     "usd_out": 24995.392679,
+     "loss": 0.001016926251291017
+    },
+    {
+     "usd_in": 50000,
+     "usd_out": 49950.391941,
+     "loss": 0.0018241218091302747
+    },
+    {
+     "usd_in": 100000,
+     "usd_out": 99729.363185,
+     "loss": 0.0035369012100424646
+    },
+    {
+     "usd_in": 250000,
+     "usd_out": 246463.830301,
+     "loss": 0.014965686180916205
+    },
+    {
+     "usd_in": 500000,
+     "usd_out": 478973.246321,
+     "loss": 0.042851272636431736
+    },
+    {
+     "usd_in": 562500,
+     "usd_out": 532746.463931,
+     "loss": 0.053683911713358956,
+     "refine": true
+    },
+    {
+     "usd_in": 593750,
+     "no_route": true,
+     "detail": "{\"error\":\"The route plan does not consume all the amount, please lower your amount\",\"errorCode\":\"ROUTE_PLAN_DOES_NOT_CONSUME_ALL_THE_AMOUNT\",\"meta\":{\"partialInAmount\":\"411760984870\",\"partialOutAmount\"",
+     "refine": true
+    }
+   ],
+   "sellable": {
+    "1pct": 184826.58663753947,
+    "5pct": 541245.3010803859,
+    "10pct": 562500
+   }
+  },
+  "XsDoVfqeBukxuZHWhdvWHBhgEHjGNst4MLodqsJHzoB": {
+   "symbol": "TSLAx",
+   "pledged_usd": 3383000.5980176087,
+   "multiplier": 1.0,
+   "kamino_usd": 2241692.3135306006,
+   "jup_usd": 1141308.2844870083,
+   "points": [
+    {
+     "usd_in": 1000,
+     "usd_out": 1000.8059,
+     "loss": 0.0
+    },
+    {
+     "usd_in": 10000,
+     "usd_out": 10005.021091,
+     "loss": 0.0003035462720591964
+    },
+    {
+     "usd_in": 25000,
+     "usd_out": 25000.036512,
+     "loss": 0.0008037917442332843
+    },
+    {
+     "usd_in": 50000,
+     "usd_out": 49950.76374,
+     "loss": 0.0017891832971808075
+    },
+    {
+     "usd_in": 100000,
+     "usd_out": 99309.809239,
+     "loss": 0.007701600889842952
+    },
+    {
+     "usd_in": 250000,
+     "usd_out": 242316.617998,
+     "loss": 0.03151403085053761
+    },
+    {
+     "usd_in": 375000,
+     "usd_out": 355709.098627,
+     "loss": 0.052206230660044484,
+     "refine": true
+    },
+    {
+     "usd_in": 437500,
+     "usd_out": 408984.083086,
+     "loss": 0.06593200405850064,
+     "refine": true
+    },
+    {
+     "usd_in": 468750,
+     "usd_out": 436541.469142,
+     "loss": 0.06946145351168154,
+     "refine": true
+    },
+    {
+     "usd_in": 484375,
+     "usd_out": 449266.547923,
+     "loss": 0.07322885044774674,
+     "refine": true
+    },
+    {
+     "usd_in": 500000,
+     "no_route": true,
+     "detail": "{\"error\":\"The route plan does not consume all the amount, please lower your amount\",\"errorCode\":\"ROUTE_PLAN_DOES_NOT_CONSUME_ALL_THE_AMOUNT\",\"meta\":{\"partialInAmount\":\"125391226668\",\"partialOutAmount\""
+    }
+   ],
+   "sellable": {
+    "1pct": 114478.14721524119,
+    "5pct": 361672.3289430612,
+    "10pct": 484375
+   }
+  },
+  "XsueG8BtpquVJX9LVLLEGuViXUungE6WmK5YZ3p3bd1": {
+   "symbol": "CRCLx",
+   "pledged_usd": 1941444.5037453496,
+   "multiplier": 1.0,
+   "kamino_usd": 1941444.5037453496,
+   "jup_usd": 0,
+   "points": [
+    {
+     "usd_in": 1000,
+     "usd_out": 1000.341924,
+     "loss": 0.0
+    },
+    {
+     "usd_in": 10000,
+     "usd_out": 9997.1738,
+     "loss": 0.0006243305264089782
+    },
+    {
+     "usd_in": 25000,
+     "usd_out": 24969.842932,
+     "loss": 0.001547677531907543
+    },
+    {
+     "usd_in": 50000,
+     "usd_out": 49860.848639,
+     "loss": 0.0031238830893984826
+    },
+    {
+     "usd_in": 100000,
+     "usd_out": 99459.392252,
+     "loss": 0.005746036772122709
+    },
+    {
+     "usd_in": 250000,
+     "usd_out": 246772.632074,
+     "loss": 0.013246866282493275
+    },
+    {
+     "usd_in": 500000,
+     "usd_out": 486212.307786,
+     "loss": 0.027907766092986397
+    },
+    {
+     "usd_in": 750000,
+     "usd_out": 715824.517341,
+     "loss": 0.045893542108508045,
+     "refine": true
+    },
+    {
+     "usd_in": 875000,
+     "usd_out": 823759.227187,
+     "loss": 0.0588826738154955,
+     "refine": true
+    },
+    {
+     "usd_in": 937500,
+     "usd_out": 875851.85735,
+     "loss": 0.06607734939505217,
+     "refine": true
+    },
+    {
+     "usd_in": 968750,
+     "usd_out": 900010.409316,
+     "loss": 0.07127455035574093,
+     "refine": true
+    },
+    {
+     "usd_in": 1000000,
+     "no_route": true,
+     "detail": "{\"error\":\"The route plan does not consume all the amount, please lower your amount\",\"errorCode\":\"ROUTE_PLAN_DOES_NOT_CONSUME_ALL_THE_AMOUNT\",\"meta\":{\"partialInAmount\":\"2252078759597\",\"partialOutAmount"
+    }
+   ],
+   "sellable": {
+    "1pct": 185069.8557138742,
+    "5pct": 789518.210147978,
+    "10pct": 968750
+   }
+  },
+  "XsCPL9dNWBMvFtTmwcCA5v3xWPSMEBCszbQdiLLq6aN": {
+   "symbol": "GOOGLx",
+   "pledged_usd": 1731196.3734385544,
+   "multiplier": 1.0029181453141018,
+   "kamino_usd": 1731196.3734385544,
+   "jup_usd": 0,
+   "points": [
+    {
+     "usd_in": 1000,
+     "usd_out": 998.443405,
+     "loss": 0.0
+    },
+    {
+     "usd_in": 10000,
+     "usd_out": 9972.109483,
+     "loss": 0.001234378126820257
+    },
+    {
+     "usd_in": 25000,
+     "usd_out": 24868.381676,
+     "loss": 0.0037139190277889478
+    },
+    {
+     "usd_in": 50000,
+     "usd_out": 49591.946162,
+     "loss": 0.006614778290813583
+    },
+    {
+     "usd_in": 100000,
+     "usd_out": 98110.111577,
+     "loss": 0.017369326236372773
+    },
+    {
+     "usd_in": 175000,
+     "usd_out": 166763.517197,
+     "loss": 0.04557997057143437,
+     "refine": true
+    },
+    {
+     "usd_in": 184375,
+     "usd_out": 173676.844894,
+     "loss": 0.05655533084555653,
+     "refine": true
+    },
+    {
+     "usd_in": 193750,
+     "no_route": true,
+     "detail": "{\"error\":\"The route plan does not consume all the amount, please lower your amount\",\"errorCode\":\"ROUTE_PLAN_DOES_NOT_CONSUME_ALL_THE_AMOUNT\",\"meta\":{\"partialInAmount\":\"63825355239\",\"partialOutAmount\":",
+     "refine": true
+    }
+   ],
+   "sellable": {
+    "1pct": 65738.55882331278,
+    "5pct": 178775.5276234991,
+    "10pct": 184375
+   }
+  },
+  "SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb": {
+   "symbol": "SPCX",
+   "pledged_usd": 979483.5407256588,
+   "multiplier": 1.0,
+   "kamino_usd": 979483.5407256588,
+   "jup_usd": 0,
+   "points": [
+    {
+     "usd_in": 1000,
+     "usd_out": 1000.134518,
+     "loss": 0.0
+    },
+    {
+     "usd_in": 10000,
+     "usd_out": 9996.281049,
+     "loss": 0.000506344987484808
+    },
+    {
+     "usd_in": 25000,
+     "usd_out": 24974.123646,
+     "loss": 0.0011694148526527615
+    },
+    {
+     "usd_in": 50000,
+     "usd_out": 49921.028946,
+     "loss": 0.0017137085553523557
+    },
+    {
+     "usd_in": 100000,
+     "usd_out": 99725.673776,
+     "loss": 0.0028773931788241836
+    },
+    {
+     "usd_in": 250000,
+     "usd_out": 247521.503186,
+     "loss": 0.010047153732974046
+    },
+    {
+     "usd_in": 500000,
+     "usd_out": 487584.554537,
+     "loss": 0.02496205108081262
+    },
+    {
+     "usd_in": 1000000,
+     "usd_out": 953439.871988,
+     "loss": 0.04668836558643796
+    },
+    {
+     "usd_in": 2000000,
+     "usd_out": 1776577.126042,
+     "loss": 0.11183091170841863
+    }
+   ],
+   "sellable": {
+    "1pct": 249013.4872855673,
+    "5pct": 1050836.7359077574,
+    "10pct": 1818384.260168999
+   }
+  },
+  "Xs78JED6PFZxWc2wCEPspZW9kL3Se5J7L5TChKgsidH": {
+   "symbol": "STRCx",
+   "pledged_usd": 336932.83296235435,
+   "multiplier": 1.1147997403742205,
+   "kamino_usd": 336932.83296235435,
+   "jup_usd": 0,
+   "points": [
+    {
+     "usd_in": 1000,
+     "usd_out": 997.714509,
+     "loss": 0.0
+    },
+    {
+     "usd_in": 10000,
+     "usd_out": 9896.450398,
+     "loss": 0.008087954146409948
+    },
+    {
+     "usd_in": 17500,
+     "usd_out": 17071.504703,
+     "loss": 0.022250808565576596,
+     "refine": true
+    },
+    {
+     "usd_in": 19375,
+     "usd_out": 18805.561151,
+     "loss": 0.02716699112015375,
+     "refine": true
+    },
+    {
+     "usd_in": 20312,
+     "usd_out": 19647.686989,
+     "loss": 0.030513503263240316,
+     "refine": true
+    },
+    {
+     "usd_in": 21250,
+     "no_route": true,
+     "detail": "{\"error\":\"The route plan does not consume all the amount, please lower your amount\",\"errorCode\":\"ROUTE_PLAN_DOES_NOT_CONSUME_ALL_THE_AMOUNT\",\"meta\":{\"partialInAmount\":\"16557563051\",\"partialOutAmount\":",
+     "refine": true
+    }
+   ],
+   "sellable": {
+    "1pct": 11012.532041741426,
+    "5pct": 20312,
+    "10pct": 20312
+   }
+  },
+  "XsvNBAYkrDRNhA7wPHQfX3ZUXZyZLdnCQDfHZ56bzpg": {
+   "symbol": "HOODx",
+   "pledged_usd": 219976.5805807688,
+   "multiplier": 1.0,
+   "kamino_usd": 219976.5805807688,
+   "jup_usd": 0,
+   "points": [
+    {
+     "usd_in": 1000,
+     "usd_out": 1015.816171,
+     "loss": 0.0
+    },
+    {
+     "usd_in": 10000,
+     "usd_out": 10088.316925,
+     "loss": 0.006875730766448096
+    },
+    {
+     "usd_in": 25000,
+     "usd_out": 23056.895117,
+     "loss": 0.09208395080767029
+    },
+    {
+     "usd_in": 26562,
+     "no_route": true,
+     "detail": "{\"error\":\"The route plan does not consume all the amount, please lower your amount\",\"errorCode\":\"ROUTE_PLAN_DOES_NOT_CONSUME_ALL_THE_AMOUNT\",\"meta\":{\"partialInAmount\":\"35112096226\",\"partialOutAmount\":",
+     "refine": true
+    }
+   ],
+   "sellable": {
+    "1pct": 10549.99433717318,
+    "5pct": 17591.56849175276,
+    "10pct": 25000
+   }
+  },
+  "XsbEhLAtcf6HdfpFZ5xEMdqW8nfAvcsP5bdudRLJzJp": {
+   "symbol": "AAPLx",
+   "pledged_usd": 187086.65845185716,
+   "multiplier": 1.0038023030588032,
+   "kamino_usd": 187086.65845185716,
+   "jup_usd": 0,
+   "points": [
+    {
+     "usd_in": 1000,
+     "usd_out": 998.737539,
+     "loss": 0.0
+    },
+    {
+     "usd_in": 10000,
+     "usd_out": 9961.06775,
+     "loss": 0.0026340894351823962
+    },
+    {
+     "usd_in": 25000,
+     "usd_out": 24809.171318,
+     "loss": 0.006378739189455751
+    },
+    {
+     "usd_in": 50000,
+     "usd_out": 49201.249006,
+     "loss": 0.014731156390427769
+    },
+    {
+     "usd_in": 100000,
+     "usd_out": 96353.969331,
+     "loss": 0.0352423377669796
+    },
+    {
+     "usd_in": 175000,
+     "usd_out": 162284.054567,
+     "loss": 0.07149033809515037,
+     "refine": true
+    },
+    {
+     "usd_in": 212500,
+     "usd_out": 192551.122725,
+     "loss": 0.0927316786571809,
+     "refine": true
+    },
+    {
+     "usd_in": 221875,
+     "no_route": true,
+     "detail": "{\"error\":\"The route plan does not consume all the amount, please lower your amount\",\"errorCode\":\"ROUTE_PLAN_DOES_NOT_CONSUME_ALL_THE_AMOUNT\",\"meta\":{\"partialInAmount\":\"59852879812\",\"partialOutAmount\":",
+     "refine": true
+    }
+   ],
+   "sellable": {
+    "1pct": 35838.960517090854,
+    "5pct": 130534.77867622787,
+    "10pct": 212500
+   }
+  },
+  "MUxEsUKSMACyw5fZf68wxf5FLnZVhtU9CwH8uNNGay1": {
+   "symbol": "MU",
+   "pledged_usd": 19194.6433062678,
+   "multiplier": 1.0001833064774783,
+   "kamino_usd": 19194.6433062678,
+   "jup_usd": 0,
+   "points": [
+    {
+     "usd_in": 1000,
+     "usd_out": 999.903264,
+     "loss": 0.0
+    },
+    {
+     "usd_in": 10000,
+     "usd_out": 9999.065103,
+     "loss": -3.246614064478237e-06
+    },
+    {
+     "usd_in": 25000,
+     "usd_out": 24982.621113,
+     "loss": 0.0005984773743072935
+    },
+    {
+     "usd_in": 50000,
+     "usd_out": 49900.595449,
+     "loss": 0.0018915379998200033
+    },
+    {
+     "usd_in": 100000,
+     "usd_out": 99518.634978,
+     "loss": 0.004717370559558565
+    },
+    {
+     "usd_in": 250000,
+     "usd_out": 246675.329716,
+     "loss": 0.013203222362918487
+    },
+    {
+     "usd_in": 500000,
+     "usd_out": 486104.932813,
+     "loss": 0.02769607758176107
+    },
+    {
+     "usd_in": 1000000,
+     "usd_out": 943163.353153,
+     "loss": 0.056745400170030824
+    },
+    {
+     "usd_in": 1500000,
+     "usd_out": 1358732.644006,
+     "loss": 0.09409060327793217,
+     "refine": true
+    },
+    {
+     "usd_in": 1750000,
+     "usd_out": 1547493.192163,
+     "loss": 0.11563262574454114,
+     "refine": true
+    },
+    {
+     "usd_in": 1812500,
+     "no_route": true,
+     "detail": "{\"error\":\"The route plan does not consume all the amount, please lower your amount\",\"errorCode\":\"ROUTE_PLAN_DOES_NOT_CONSUME_ALL_THE_AMOUNT\",\"meta\":{\"partialInAmount\":\"2228061216\",\"partialOutAmount\":\"",
+     "refine": true
+    }
+   ],
+   "sellable": {
+    "1pct": 193378.30007265403,
+    "5pct": 883897.461816293,
+    "10pct": 1568579.8737238767
+   }
+  },
+  "SNDKbwMUQvZhnLnxLduradgLHG5KrPuKwpnrkkGRhfH": {
+   "symbol": "SNDK",
+   "pledged_usd": 11986.876238992818,
+   "multiplier": 8.000000642965107,
+   "kamino_usd": 11986.876238992818,
+   "jup_usd": 0,
+   "points": [
+    {
+     "usd_in": 1000,
+     "usd_out": 997.091972,
+     "loss": 0.0
+    },
+    {
+     "usd_in": 10000,
+     "usd_out": 9303.112899,
+     "loss": 0.06697544857978266
+    },
+    {
+     "usd_in": 25000,
+     "usd_out": 2854.929148,
+     "loss": 0.885469776984625
+    },
+    {
+     "usd_in": 50000,
+     "usd_out": 3067.076145,
+     "loss": 0.9384795739785577
+    },
+    {
+     "usd_in": 100000,
+     "usd_out": 3186.250772,
+     "loss": 0.9680445649802103
+    },
+    {
+     "usd_in": 250000,
+     "usd_out": 3261.888162,
+     "loss": 0.9869143940434815
+    },
+    {
+     "usd_in": 500000,
+     "usd_out": 3287.569429,
+     "loss": 0.9934056846884332
+    },
+    {
+     "usd_in": 1000000,
+     "usd_out": 3300.406195,
+     "loss": 0.9966899681396693
+    },
+    {
+     "usd_in": 2000000,
+     "usd_out": 3307.121228,
+     "loss": 0.9983416167611066
+    }
+   ],
+   "sellable": {
+    "1pct": 2343.7759941658323,
+    "5pct": 7718.87997082916,
+    "10pct": 10605.218941796065
+   }
+  },
+  "SKHYhSjuRWHgikq8eRKbtBbpABgJSkd7ytQV14i9EQ3": {
+   "symbol": "SKHY",
+   "pledged_usd": 7513.504888969532,
+   "multiplier": 1.0093675016808117,
+   "kamino_usd": 7513.504888969532,
+   "jup_usd": 0,
+   "points": [
+    {
+     "usd_in": 1000,
+     "usd_out": 999.730312,
+     "loss": 0.0
+    },
+    {
+     "usd_in": 10000,
+     "usd_out": 9971.972382,
+     "loss": 0.002533757123891367
+    },
+    {
+     "usd_in": 25000,
+     "usd_out": 24787.920547,
+     "loss": 0.00821570579726516
+    },
+    {
+     "usd_in": 50000,
+     "usd_out": 49063.789722,
+     "loss": 0.01845949586452078
+    },
+    {
+     "usd_in": 100000,
+     "usd_out": 95024.256384,
+     "loss": 0.04950109801212077
+    },
+    {
+     "usd_in": 137500,
+     "usd_out": 125806.947566,
+     "loss": 0.08479356114409975,
+     "refine": true
+    },
+    {
+     "usd_in": 146875,
+     "no_route": true,
+     "detail": "{\"error\":\"The route plan does not consume all the amount, please lower your amount\",\"errorCode\":\"ROUTE_PLAN_DOES_NOT_CONSUME_ALL_THE_AMOUNT\",\"meta\":{\"partialInAmount\":\"1110674627\",\"partialOutAmount\":\"",
+     "refine": true
+    }
+   ],
+   "sellable": {
+    "1pct": 29354.575286637206,
+    "5pct": 100530.1082124959,
+    "10pct": 137500
+   }
+  }
+ }
+}
