@@ -1,0 +1,491 @@
+{
+ "fetched_at": "2026-12-20T10:58:35Z",
+ "stocks": {
+  "2HehXG149TXuVptQhbiWAWDjbbuCsXSAtLTB5wc2aajK": {
+   "issuer": "superstate",
+   "usdPrice": null,
+   "share": 10.92,
+   "decimals": 6
+  },
+  "MUxEsUKSMACyw5fZf68wxf5FLnZVhtU9CwH8uNNGay1": {
+   "issuer": "backpack",
+   "usdPrice": 797.4880853634957,
+   "share": 804.151,
+   "decimals": 6
+  },
+  "SKHYhSjuRWHgikq8eRKbtBbpABgJSkd7ytQV14i9EQ3": {
+   "issuer": "backpack",
+   "usdPrice": 130.8313994533306,
+   "share": 132,
+   "decimals": 6
+  },
+  "SNDKbwMUQvZhnLnxLduradgLHG5KrPuKwpnrkkGRhfH": {
+   "issuer": "backpack",
+   "usdPrice": 90.83141224011315,
+   "share": 92.083,
+   "decimals": 6
+  },
+  "SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb": {
+   "issuer": "backpack",
+   "usdPrice": 155.43711442936353,
+   "share": 154.58,
+   "decimals": 6
+  },
+  "Xs78JED6PFZxWc2wCEPspZW9kL3Se5J7L5TChKgsidH": {
+   "issuer": "xstocks",
+   "usdPrice": 94.54588582080038,
+   "share": 95.435,
+   "decimals": 8
+  },
+  "Xs8S1uUs1zvS2p7iwtsG3b6fkhpvmwz4GYU3gWAmWHZ": {
+   "issuer": "xstocks",
+   "usdPrice": 676.6345776540659,
+   "share": 679.276,
+   "decimals": 8
+  },
+  "XsCPL9dNWBMvFtTmwcCA5v3xWPSMEBCszbQdiLLq6aN": {
+   "issuer": "xstocks",
+   "usdPrice": 285.4491030726343,
+   "share": 284.46,
+   "decimals": 8
+  },
+  "XsDoVfqeBukxuZHWhdvWHBhgEHjGNst4MLodqsJHzoB": {
+   "issuer": "xstocks",
+   "usdPrice": 391.0752402859706,
+   "share": 393.527,
+   "decimals": 8
+  },
+  "XsP7xzNPvEHS1m6qfanPUGjNmdnmsLKEoNAnHjdxxyZ": {
+   "issuer": "xstocks",
+   "usdPrice": 61.09687038329485,
+   "share": 60.984,
+   "decimals": 8
+  },
+  "Xsa62P5mvPszXL1krVUnU5ar38bBSVcWAB6fmPCo5Zu": {
+   "issuer": "xstocks",
+   "usdPrice": 711.8577732729534,
+   "share": 714.994,
+   "decimals": 8
+  },
+  "XsbEhLAtcf6HdfpFZ5xEMdqW8nfAvcsP5bdudRLJzJp": {
+   "issuer": "xstocks",
+   "usdPrice": 338.8398425827239,
+   "share": 338.625,
+   "decimals": 8
+  },
+  "Xsc9qvGR1efVDFGLrVsmkzv3qi45LTBjeUKSPmx9qEh": {
+   "issuer": "xstocks",
+   "usdPrice": 139.81631538966957,
+   "share": 141.774,
+   "decimals": 8
+  },
+  "XsoCS1TfEyfFhfvj8EtZ528L3CaKBDBRqRapnBbDF2W": {
+   "issuer": "xstocks",
+   "usdPrice": 727.7049940992265,
+   "share": 728.474,
+   "decimals": 8
+  },
+  "XsueG8BtpquVJX9LVLLEGuViXUungE6WmK5YZ3p3bd1": {
+   "issuer": "xstocks",
+   "usdPrice": 46.396223207449914,
+   "share": 46.521,
+   "decimals": 8
+  },
+  "XsvNBAYkrDRNhA7wPHQfX3ZUXZyZLdnCQDfHZ56bzpg": {
+   "issuer": "xstocks",
+   "usdPrice": 75.85891426762369,
+   "share": 74.45,
+   "decimals": 8
+  }
+ },
+ "kamino": {
+  "XsoCS1TfEyfFhfvj8EtZ528L3CaKBDBRqRapnBbDF2W": {
+   "usd": 7020593.3423474245,
+   "symbol": "SPYx",
+   "markets": [
+    {
+     "market": "5wJeMrUYECGq41fxRESKALVcHnNX26TAWy4W98yULsua",
+     "usd": 3434747.570514446,
+     "maxLtv": "0.73"
+    },
+    {
+     "market": "8BNUWRSibVasaAmhYpBCFpGgMisGKfVAf9ho3Cmf6vjr",
+     "usd": 3585845.771832979,
+     "maxLtv": "0.72"
+    }
+   ]
+  },
+  "Xs8S1uUs1zvS2p7iwtsG3b6fkhpvmwz4GYU3gWAmWHZ": {
+   "usd": 4878903.035357442,
+   "symbol": "QQQx",
+   "markets": [
+    {
+     "market": "5wJeMrUYECGq41fxRESKALVcHnNX26TAWy4W98yULsua",
+     "usd": 2938561.687608152,
+     "maxLtv": "0.7"
+    },
+    {
+     "market": "8BNUWRSibVasaAmhYpBCFpGgMisGKfVAf9ho3Cmf6vjr",
+     "usd": 1940341.3477492894,
+     "maxLtv": "0.7"
+    }
+   ]
+  },
+  "XsvNBAYkrDRNhA7wPHQfX3ZUXZyZLdnCQDfHZ56bzpg": {
+   "usd": 256193.54801045265,
+   "symbol": "HOODx",
+   "markets": [
+    {
+     "market": "5wJeMrUYECGq41fxRESKALVcHnNX26TAWy4W98yULsua",
+     "usd": 256193.54801045265,
+     "maxLtv": "0.3"
+    }
+   ]
+  },
+  "XsCPL9dNWBMvFtTmwcCA5v3xWPSMEBCszbQdiLLq6aN": {
+   "usd": 1858741.6652525954,
+   "symbol": "GOOGLx",
+   "markets": [
+    {
+     "market": "5wJeMrUYECGq41fxRESKALVcHnNX26TAWy4W98yULsua",
+     "usd": 1858741.6652525954,
+     "maxLtv": "0.6"
+    }
+   ]
+  },
+  "XsueG8BtpquVJX9LVLLEGuViXUungE6WmK5YZ3p3bd1": {
+   "usd": 2185896.670513486,
+   "symbol": "CRCLx",
+   "markets": [
+    {
+     "market": "5wJeMrUYECGq41fxRESKALVcHnNX26TAWy4W98yULsua",
+     "usd": 2185896.670513486,
+     "maxLtv": "0.3"
+    }
+   ]
+  },
+  "XsDoVfqeBukxuZHWhdvWHBhgEHjGNst4MLodqsJHzoB": {
+   "usd": 2436754.7944959574,
+   "symbol": "TSLAx",
+   "markets": [
+    {
+     "market": "5wJeMrUYECGq41fxRESKALVcHnNX26TAWy4W98yULsua",
+     "usd": 2436754.7944959574,
+     "maxLtv": "0.55"
+    }
+   ]
+  },
+  "Xsc9qvGR1efVDFGLrVsmkzv3qi45LTBjeUKSPmx9qEh": {
+   "usd": 4594008.302933657,
+   "symbol": "NVDAx",
+   "markets": [
+    {
+     "market": "5wJeMrUYECGq41fxRESKALVcHnNX26TAWy4W98yULsua",
+     "usd": 1598763.3764744818,
+     "maxLtv": "0.55"
+    },
+    {
+     "market": "8BNUWRSibVasaAmhYpBCFpGgMisGKfVAf9ho3Cmf6vjr",
+     "usd": 2995244.9264591746,
+     "maxLtv": "0.62"
+    }
+   ]
+  },
+  "Xsa62P5mvPszXL1krVUnU5ar38bBSVcWAB6fmPCo5Zu": {
+   "usd": 0.7158745069761449,
+   "symbol": "METAx",
+   "markets": [
+    {
+     "market": "5wJeMrUYECGq41fxRESKALVcHnNX26TAWy4W98yULsua",
+     "usd": 0.7158745069761449,
+     "maxLtv": "0.35"
+    }
+   ]
+  },
+  "XsbEhLAtcf6HdfpFZ5xEMdqW8nfAvcsP5bdudRLJzJp": {
+   "usd": 193058.40384466085,
+   "symbol": "AAPLx",
+   "markets": [
+    {
+     "market": "5wJeMrUYECGq41fxRESKALVcHnNX26TAWy4W98yULsua",
+     "usd": 193058.40384466085,
+     "maxLtv": "0.4"
+    }
+   ]
+  },
+  "XsP7xzNPvEHS1m6qfanPUGjNmdnmsLKEoNAnHjdxxyZ": {
+   "usd": 5380186.885018638,
+   "symbol": "MSTRx",
+   "markets": [
+    {
+     "market": "5wJeMrUYECGq41fxRESKALVcHnNX26TAWy4W98yULsua",
+     "usd": 5380186.885018638,
+     "maxLtv": "0.3"
+    }
+   ]
+  },
+  "2HehXG149TXuVptQhbiWAWDjbbuCsXSAtLTB5wc2aajK": {
+   "usd": 17.48676384,
+   "symbol": "GLXY",
+   "markets": [
+    {
+     "market": "CF32kn7AY8X1bW7ZkGcHc4X9ZWTxqKGCJk6QwrQkDcdw",
+     "usd": 17.48676384,
+     "maxLtv": "0.3"
+    }
+   ]
+  },
+  "Xs78JED6PFZxWc2wCEPspZW9kL3Se5J7L5TChKgsidH": {
+   "usd": 331420.8515214832,
+   "symbol": "STRCx",
+   "markets": [
+    {
+     "market": "B7a2Dmdnfg8zfZX2814d6Xo6ctxs22jnTuCcjTq5KcPD",
+     "usd": 331420.8515214832,
+     "maxLtv": "0.5"
+    }
+   ]
+  },
+  "SKHYhSjuRWHgikq8eRKbtBbpABgJSkd7ytQV14i9EQ3": {
+   "usd": 8143.811862861078,
+   "symbol": "SKHY",
+   "markets": [
+    {
+     "market": "4iRHKGsTq3e4uut6e4PfyV9AEbNuXaMu9JaSP378p9qy",
+     "usd": 8143.811862861078,
+     "maxLtv": "0.4"
+    }
+   ]
+  },
+  "SNDKbwMUQvZhnLnxLduradgLHG5KrPuKwpnrkkGRhfH": {
+   "usd": 13160.591189784083,
+   "symbol": "SNDK",
+   "markets": [
+    {
+     "market": "4iRHKGsTq3e4uut6e4PfyV9AEbNuXaMu9JaSP378p9qy",
+     "usd": 13160.591189784083,
+     "maxLtv": "0.3"
+    }
+   ]
+  },
+  "MUxEsUKSMACyw5fZf68wxf5FLnZVhtU9CwH8uNNGay1": {
+   "usd": 20157.702404916217,
+   "symbol": "MU",
+   "markets": [
+    {
+     "market": "4iRHKGsTq3e4uut6e4PfyV9AEbNuXaMu9JaSP378p9qy",
+     "usd": 20157.702404916217,
+     "maxLtv": "0.4"
+    }
+   ]
+  },
+  "SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb": {
+   "usd": 1005909.9687596,
+   "symbol": "SPCX",
+   "markets": [
+    {
+     "market": "4iRHKGsTq3e4uut6e4PfyV9AEbNuXaMu9JaSP378p9qy",
+     "usd": 1005909.9687596,
+     "maxLtv": "0.3"
+    }
+   ]
+  }
+ },
+ "jupiter_lend": {
+  "XsDoVfqeBukxuZHWhdvWHBhgEHjGNst4MLodqsJHzoB": {
+   "usd": 1251181.6513102273,
+   "symbol": "TSLAx",
+   "vaults": [
+    {
+     "vault": "5f561RUPHDqRh98W62FdaYjHCqEvwzV7ePHXszdfQC5Z",
+     "usd": 1035503.4028840619,
+     "collateralFactor": "650",
+     "liquidationThreshold": "750",
+     "borrowSymbol": "USDC"
+    },
+    {
+     "vault": "3zvPLKm39qtTzqRg3i5N1cLKEvW7eqq7Pojzvkn4VreQ",
+     "usd": 215678.24842616552,
+     "collateralFactor": "650",
+     "liquidationThreshold": "750",
+     "borrowSymbol": "JupUSD"
+    }
+   ]
+  },
+  "XsoCS1TfEyfFhfvj8EtZ528L3CaKBDBRqRapnBbDF2W": {
+   "usd": 8880315.935266605,
+   "symbol": "SPYx",
+   "vaults": [
+    {
+     "vault": "9ewVy9vTQ1R5Kgp5VDaygXU59z1k6H3AZhoaNyeKMYEr",
+     "usd": 8330556.432901604,
+     "collateralFactor": "750",
+     "liquidationThreshold": "850",
+     "borrowSymbol": "USDC"
+    },
+    {
+     "vault": "DdfzCbtHxKFAUsBCkdc5Jdi1hadfoYeBzbNpxBDWKRN5",
+     "usd": 549759.5023650008,
+     "collateralFactor": "750",
+     "liquidationThreshold": "850",
+     "borrowSymbol": "JupUSD"
+    }
+   ]
+  },
+  "Xs8S1uUs1zvS2p7iwtsG3b6fkhpvmwz4GYU3gWAmWHZ": {
+   "usd": 881423.4126797566,
+   "symbol": "QQQx",
+   "vaults": [
+    {
+     "vault": "Fsn7PpTfBbdKi9MCjNWzq49uzJ2jSPsKRquMhHALjW6o",
+     "usd": 751352.53568061,
+     "collateralFactor": "750",
+     "liquidationThreshold": "850",
+     "borrowSymbol": "USDC"
+    },
+    {
+     "vault": "EdepRi812J9QcPjaCiRq8UZ56b4WPWWr2BKis8XtAP7H",
+     "usd": 130070.87699914665,
+     "collateralFactor": "750",
+     "liquidationThreshold": "850",
+     "borrowSymbol": "JupUSD"
+    }
+   ]
+  },
+  "Xsc9qvGR1efVDFGLrVsmkzv3qi45LTBjeUKSPmx9qEh": {
+   "usd": 1083666.5644307921,
+   "symbol": "NVDAx",
+   "vaults": [
+    {
+     "vault": "Dnrc3CxMiDbcLPNaDVFZKf8SapkbQE6Az2obcKfWwBke",
+     "usd": 1014390.2200671752,
+     "collateralFactor": "650",
+     "liquidationThreshold": "750",
+     "borrowSymbol": "USDC"
+    },
+    {
+     "vault": "14R6LgJe6UNmExr3FgaYVqLgDh219ayRUUBpZuQwHzzm",
+     "usd": 69276.34436361684,
+     "collateralFactor": "650",
+     "liquidationThreshold": "750",
+     "borrowSymbol": "JupUSD"
+    }
+   ]
+  }
+ },
+ "loopscale_llama": {
+  "date": 1797763799,
+  "tokens": {
+   "SOL": 486836.79990999994,
+   "JUP": 7033.48039,
+   "USDC": 9295500.37867,
+   "JLP": 594918.50073,
+   "USDT": 29152.57053,
+   "USDS": 332.95659,
+   "USX": 15219.09757,
+   "CBBTC": 172338.55078,
+   "PT-BULKSOL-26FEB26": 2711.83098,
+   "ONYC": 14324721.50012,
+   "JUPSOL": 2012192.91906,
+   "SRONYC": 700154.21933,
+   "INF": 71926.63755,
+   "ALP": 0.17556,
+   "USDG": 631970.66968,
+   "EXPONENT PT-FRAGSOL-10JUL25": 4422.27878,
+   "JITOSOL": 55592.49556,
+   "MET": 11223.57619,
+   "WFRAGSOL": 47792.85456,
+   "CRCLX": 414.97586,
+   "EXPONENT PT-KYSOL-14JUN25": 45.47319,
+   "RAY": 0.02087,
+   "PT-USX-09FEB26": 1104.30085,
+   "DBR": 2301.10199,
+   "PST": 767066.02205,
+   "BONK": 1137651.01124,
+   "EUSX": 201.17311,
+   "EXPONENT PT-ONYC-10JAN27": 2795060.56972,
+   "HSOL": 123.03583,
+   "PT-FRAGSOL-12FEB26": 2469.04488,
+   "PUDGY PENGUINS": 1431.53681,
+   "SYRUPUSDC": 84530.99318,
+   "WBTC": 145.18345,
+   "STKESOL": 100495.69956,
+   "SUSDE": 3746.95503,
+   "HUBSOL": 10454.58622,
+   "JTO": 264.37588,
+   "BSOL": 9.16927,
+   "PT-ONYC-10SEP26": 80.74015,
+   "PRIME": 2361711.83379,
+   "PT-EUSX-11MAR26": 72.28119,
+   "MSOL": 8778.2891,
+   "PYUSD": 752.87979,
+   "SPYX": 44.38314,
+   "SUSD.INFRA": 155.07972,
+   "EXPONENT PT-USX-16SEP26": 1410.16571,
+   "GRASS": 0.0192,
+   "NVDAX": 152.26216,
+   "BBSOL": 84.94526,
+   "WIF": 2219.32714,
+   "TSLAX": 6844.06413,
+   "PUMP": 213.60369,
+   "EXPONENT PT-FRAGSOL-31OCT25": 614.11861,
+   "STRONGSOL": 466.64533,
+   "EXPONENT PT-EUSX-16SEP26": 2893.83703,
+   "ZBTC": 197735.02912,
+   "KYSOL": 1521.80723,
+   "XBTC": 39560.54967,
+   "EXPONENT PT-SRONYC-10JAN27": 608342.78689,
+   "PT-USX-01JUN26": 128.90064,
+   "ORCA": 0.26559,
+   "W": 0.15828,
+   "USD.INFRA": 8554072.70504,
+   "PICOSOL": 2168.99088,
+   "USCC": 1035.23785,
+   "$WEN": 970.92346,
+   "WETH": 34793.01552,
+   "KMNO": 876.16004,
+   "DRIFT": 0.00392,
+   "GOAT": 10.36951,
+   "MSTRX": 8.05796,
+   "HNT": 0.20894,
+   "AAPLX": 680.09009,
+   "RKUSOL": 29779.99183,
+   "HYPE": 439.91248,
+   "QQQX": 4.3838,
+   "PYTH": 68.81185,
+   "BONKSOL": 78.43743,
+   "VSOL": 18.35901,
+   "LANTERNSOL": 54.15301,
+   "POPCAT": 39.62502,
+   "PT-EUSX-01JUN26": 0.31175,
+   "JUPUSD": 36.07123,
+   "SLX": 1270.45782,
+   "WYLDS": 1228.6934,
+   "TGBP": 22980.07849,
+   "CASH": 4.4147,
+   "WFRAGBTC": 36732.44238,
+   "SHYUSD": 586801.95045,
+   "HYLOSOL": 409817.48718,
+   "XSOL": 141315.78923,
+   "MLP-USDC-USDT": 1916.94722,
+   "SSOL": 2423.79539,
+   "TESOURO": 5674.35498,
+   "LRTSSOL": 1081.25205,
+   "HYUSD": 159214.42952,
+   "GOLD": 302.15478,
+   "HYLOSOL+": 107198.87021,
+   "ACRED": 2104817.8831,
+   "CETES": 5899.01907,
+   "PHASESOL": 581558.5326,
+   "USD*": 0.02097,
+   "DEFINSOL": 5.23671,
+   "JUICED": 6215.55413,
+   "MON": 307.90058,
+   "SECZ": 72581.40417,
+   "MXNE": 45790.44004,
+   "BRZ": 9939.60191
+  }
+ },
+ "kamino_all_total_usd": 1482063816.7155035,
+ "jupiter_all_total_usd": 903543185.9637892
+}
