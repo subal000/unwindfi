@@ -1,9 +1,9 @@
 {
-  "snapshot_dir": "snapshots/2026-12-31T2112Z",
-  "fetched_at": "2026-12-31T21:15:42Z",
+  "snapshot_dir": "snapshots/2027-01-01T1350Z",
+  "fetched_at": "2027-01-01T13:54:01Z",
   "totals": {
-    "pledged": 41794047,
-    "sellable5": 3963501,
-    "coverage": 0.0948
+    "pledged": 41815540,
+    "sellable5": 4041792,
+    "coverage": 0.0967
   }
 }
